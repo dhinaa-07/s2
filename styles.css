@@ -83,6 +83,14 @@ h1 {
   word-break: break-word;
 }
 
+.edit-input {
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.95rem;
+}
+
 .todo-item.completed label {
   color: var(--muted);
   text-decoration: line-through;
@@ -94,6 +102,27 @@ h1 {
   color: #b91c1c;
   cursor: pointer;
   font-size: 0.95rem;
+}
+
+.edit-btn,
+.save-btn,
+.cancel-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.edit-btn {
+  color: #0f766e;
+}
+
+.save-btn {
+  color: #166534;
+}
+
+.cancel-btn {
+  color: #6b7280;
 }
 
 .empty-state {
